@@ -22,6 +22,10 @@ Gives AI agents operational eyes on SQL Server health without passwords, open po
 Upload a meeting recording in the browser and get structured minutes (summary, decisions, action items with owners) saved and emailed.
 *Python · Amazon Transcribe · Amazon EventBridge · Amazon Bedrock · Amazon SES · AWS CDK*
 
+### [ec2-state-change-servicenow](https://github.com/sheldon-whyte/ec2-state-change-servicenow)
+Turns EC2 stopped and terminated events into ServiceNow incidents through EventBridge and Lambda, with retries, a dead-letter queue, and SNS alerts.
+*Python · Amazon EventBridge · AWS Lambda · Amazon SQS · Amazon SNS · AWS Secrets Manager · AWS SAM · ServiceNow*
+
 ## The Whyte Paper
 
 I host **The Whyte Paper** on YouTube, where I explain AWS and AI from an architect's point of view: [youtube.com/@TheWhytePaper](https://www.youtube.com/@TheWhytePaper)
