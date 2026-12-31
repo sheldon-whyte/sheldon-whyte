@@ -26,6 +26,10 @@ Upload a meeting recording in the browser and get structured minutes (summary, d
 Turns EC2 stopped and terminated events into ServiceNow incidents through EventBridge and Lambda, with retries, a dead-letter queue, and SNS alerts.
 *Python · Amazon EventBridge · AWS Lambda · Amazon SQS · Amazon SNS · AWS Secrets Manager · AWS SAM · ServiceNow*
 
+### [amazon-connect-servicenow-incidents](https://github.com/sheldon-whyte/amazon-connect-servicenow-incidents)
+Turns Amazon Connect contact events, such as a disconnected outbound call, into ServiceNow incidents or interactions through EventBridge and Lambda, with retries, a dead-letter queue, and SNS alerts.
+*Python · Amazon Connect · Amazon EventBridge · AWS Lambda · Amazon SQS · Amazon SNS · AWS Secrets Manager · AWS SAM · ServiceNow*
+
 ## The Whyte Paper
 
 I host **The Whyte Paper** on YouTube, where I explain AWS and AI from an architect's point of view: [youtube.com/@TheWhytePaper](https://www.youtube.com/@TheWhytePaper)
