@@ -10,15 +10,15 @@ Technology leader with 25+ years across transportation, cruise, healthcare and f
 
 Open-source reference solutions that show how I think about cloud and AI: practical, secure by default, and measured before anything ships.
 
-### [ai-harness-evals](https://github.com/swhyte15/ai-harness-evals)
+### [ai-harness-evals](https://github.com/sheldon-whyte/ai-harness-evals)
 A model-agnostic AI harness: swap the model behind it, but prove the swap with an automated SHIP / DON'T SHIP eval gate first.
 *Python · Amazon Bedrock Converse API · AWS Lambda · AWS CDK*
 
-### [ssm-sql-health-agent](https://github.com/swhyte15/ssm-sql-health-agent)
+### [ssm-sql-health-agent](https://github.com/sheldon-whyte/ssm-sql-health-agent)
 Gives AI agents operational eyes on SQL Server health without passwords, open ports, or arbitrary shell access.
 *Python · AWS Systems Manager Run Command · IAM · CloudFormation · SQL Server*
 
-### [audio-transcribe-meeting-minutes](https://github.com/swhyte15/audio-transcribe-meeting-minutes)
+### [audio-transcribe-meeting-minutes](https://github.com/sheldon-whyte/audio-transcribe-meeting-minutes)
 Upload a meeting recording in the browser and get structured minutes (summary, decisions, action items with owners) saved and emailed.
 *Python · Amazon Transcribe · Amazon EventBridge · Amazon Bedrock · Amazon SES · AWS CDK*
 
